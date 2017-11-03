@@ -1,5 +1,3 @@
-SpeechTurtle - http://github.com/Zoomicon/SpeechTurtle
-
 Project Description
 --------------------
 Control a Turtle character on a 2D canvas using speech, either using the default audio input source
